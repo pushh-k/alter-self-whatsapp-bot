@@ -1,36 +1,200 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ALTER SELF – AI WhatsApp Bot
 
-## Getting Started
+ALTER SELF is an AI-powered WhatsApp bot that behaves like a **digital personality**, a **future version of yourself**, and a **daily motivation system** — all inside WhatsApp.
 
-First, run the development server:
+Unlike a typical chatbot, ALTER SELF is:
+- Memory-driven
+- Personality-based
+- Time-aware
+- Motivation-focused
+- AI-powered
 
-```bash
+Built using:
+- GoWA (WhatsApp Web bridge)
+- Next.js API Routes
+- Gemini AI
+- JSON-based memory
+
+---
+
+## Features
+
+### Alter Ego Personality System
+
+Switch personalities anytime.
+
+Command:
+/mode <name>
+
+
+Available modes:
+default
+savage
+mentor
+coder
+therapist
+motivator
+poet
+spiritual
+professor
+startup
+
+
+Example: /mode savage
+Bot response: Mode changed to savage
+
+
+---
+
+### Message Your Future Self
+
+Send reminders to your future self.
+
+Command:
+/future <time> <message>
+
+
+Examples:
+/future 10m Drink water
+/future 3h Study DSA
+/future 2d Apply to internships
+
+
+After time passes:
+From your past self:
+Study DSA
+
+
+---
+
+### AI Motivation System
+
+Get automated AI-generated motivation at custom intervals.
+
+Commands:
+motivation-on
+motivation-off
+motivation-time 2h
+motivation-time 30m
+motivation-time 1d
+
+
+Messages are:
+- AI generated
+- Short
+- Calm
+- Fresh on every send
+
+---
+
+### Memory System
+
+Each user has independent memory:
+- Conversation history
+- Personality mode
+- Scheduled reminders
+- Motivation intervals
+
+Everything is stored per phone number.
+
+---
+
+### AI Brain
+
+Powered by Gemini AI:
+- Dynamic response generation
+- Mode-based prompt shaping
+- History aware conversation
+- Daily motivation creation
+
+---
+
+## Command Summary
+
+| Feature | Command |
+|--------|---------|
+| Change personality | `/mode savage` |
+| Future reminder | `/future 5h message` |
+| Enable motivation | `motivation-on` |
+| Disable motivation | `motivation-off` |
+| Change motivation interval | `motivation-time 1h` |
+
+---
+
+## File Structure
+/api/message/route.js
+conversation-history.json
+user-mode.json
+future-messages.json
+motivation-users.json
+.env.local
+
+
+---
+
+## Setup Instructions
+
+### 1. Install dependencies
+npm install
+
+---
+
+### 2. Create .env.local
+GEMINI_API_KEY=YOUR_API_KEY
+
+
+---
+
+### 3. Run the server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Start WhatsApp bridge
+bridge.exe rest --port=2000 --webhook=http://localhost:3000/api/message
 
-## Learn More
+Scan QR to login.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Why ALTER SELF is Unique
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This is not a chatbot.
 
-## Deploy on Vercel
+It is:
+- A habit engine
+- A reminder system
+- A motivation assistant
+- A personality machine
+- A productivity brain
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+All packed into WhatsApp.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Roadmap
+
+Upcoming features:
+- AI journaling
+- Emotion awareness
+- Voice replies
+- Image generation
+- Goal tracking
+- Admin dashboard
+- Web UI
+- Cloud deployment
+
+---
+
+## Author
+
+Built by Pushkar.
+
+Mission:
+Turn WhatsApp into a second brain.
+
+---
+
+
+
